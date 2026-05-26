@@ -1,0 +1,36 @@
+﻿  SeaBattle.cpp
+C:\Users\Lera\OneDrive\Desktop\C++\SeaBattle2\SeaBattle2\GameForm.h(2100,27): warning C4129: "L": нераспознанная escape-последовательность символов
+  (компиляция исходного файла "SeaBattle.cpp")
+  
+C:\Users\Lera\OneDrive\Desktop\C++\SeaBattle2\SeaBattle2\GameForm.h(2100,27): warning C4129: "O": нераспознанная escape-последовательность символов
+  (компиляция исходного файла "SeaBattle.cpp")
+  
+C:\Users\Lera\OneDrive\Desktop\C++\SeaBattle2\SeaBattle2\GameForm.h(2100,27): warning C4129: "D": нераспознанная escape-последовательность символов
+  (компиляция исходного файла "SeaBattle.cpp")
+  
+C:\Users\Lera\OneDrive\Desktop\C++\SeaBattle2\SeaBattle2\GameForm.h(2100,27): warning C4129: "C": нераспознанная escape-последовательность символов
+  (компиляция исходного файла "SeaBattle.cpp")
+  
+C:\Users\Lera\OneDrive\Desktop\C++\SeaBattle2\SeaBattle2\GameForm.h(2100,27): warning C4129: "S": нераспознанная escape-последовательность символов
+  (компиляция исходного файла "SeaBattle.cpp")
+  
+C:\Users\Lera\OneDrive\Desktop\C++\SeaBattle2\SeaBattle2\GameForm.h(652,96): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+  (компиляция исходного файла "SeaBattle.cpp")
+  
+C:\Users\Lera\OneDrive\Desktop\C++\SeaBattle2\SeaBattle2\GameForm.h(658,95): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+  (компиляция исходного файла "SeaBattle.cpp")
+  
+C:\Users\Lera\OneDrive\Desktop\C++\SeaBattle2\SeaBattle2\GameForm.h(706,75): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+  (компиляция исходного файла "SeaBattle.cpp")
+  
+C:\Users\Lera\OneDrive\Desktop\C++\SeaBattle2\SeaBattle2\GameForm.h(731,75): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+  (компиляция исходного файла "SeaBattle.cpp")
+  
+C:\Users\Lera\OneDrive\Desktop\C++\SeaBattle2\SeaBattle2\GameForm.h(1852,85): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+  (компиляция исходного файла "SeaBattle.cpp")
+  
+C:\Users\Lera\OneDrive\Desktop\C++\SeaBattle2\SeaBattle2\GameForm.h(2026,93): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+  (компиляция исходного файла "SeaBattle.cpp")
+  
+  SeaBattle.obj : обнаружен модуль MSIL; для MSIL последовательная компоновка отключена; выполняется полная компоновка
+  SeaBattle2.vcxproj -> C:\Users\Lera\OneDrive\Desktop\C++\SeaBattle2\x64\Debug\SeaBattle2.exe
